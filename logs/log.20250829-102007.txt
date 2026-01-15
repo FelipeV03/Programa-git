@@ -1,0 +1,168 @@
+2025-08-29 10:09:53|ArchiSteamFarm-5256|INFO|ASF|InitCore() ArchiSteamFarm V6.2.0.5 (win-x64/bcab62aa597b4a3f97c94ce479a32350 | .NET 9.0.7; win-x64; Microsoft Windows 10.0.26100) in [C:\Users\Poguito\Downloads\Bot Steam]
+2025-08-29 10:09:53|ArchiSteamFarm-5256|INFO|ASF|InitCore() Copyright © 2015-2025 JustArchiNET
+2025-08-29 10:09:54|ArchiSteamFarm-5256|INFO|ASF|WarnAboutIncompleteTranslation() ASF will attempt to use your preferred es-CO (Spanish (Colombia)) culture, but translation into that language is only 0,0 % complete. Perhaps you could help us improve the ASF translation for your language?
+2025-08-29 10:09:54|ArchiSteamFarm-5256|INFO|ASF|InitGlobalDatabaseAndServices() Initializing GlobalDatabase...
+2025-08-29 10:10:00|ArchiSteamFarm-5256|INFO|ASF|InitPlugins() Initializing Plugins...
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|InitPlugins() Loading ItemsMatcherPlugin V6.2.0.5...
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|WarnAboutIncompleteTranslation() ASF will attempt to use your preferred es-CO (Spanish (Colombia)) culture, but translation into that language is only 0,0 % complete. Perhaps you could help us improve the ASF translation for your language?
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|InitPlugins() ItemsMatcherPlugin has been loaded successfully!
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|InitPlugins() Loading MobileAuthenticatorPlugin V6.2.0.5...
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|InitPlugins() MobileAuthenticatorPlugin has been loaded successfully!
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|InitPlugins() Loading SteamTokenDumperPlugin V6.2.0.5...
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|WarnAboutIncompleteTranslation() ASF will attempt to use your preferred es-CO (Spanish (Colombia)) culture, but translation into that language is only 0,0 % complete. Perhaps you could help us improve the ASF translation for your language?
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|InitPlugins() SteamTokenDumperPlugin has been loaded successfully!
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|InitPlugins() Loading FreePackages V1.6.0.3...
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|OnLoaded() Free Packages ASF Plugin by Citrinate
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|InitPlugins() FreePackages has been loaded successfully!
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|InitPlugins() You've loaded one or multiple custom plugins into ASF. Since we're unable to offer support for modded setups, please contact the appropriate developers of the plugins that you decided to use in case of any issues.
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|InitPlugins() FreePackages (FreePackages) plugin has been disabled from automatic updates, despite supporting such feature.
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|UpdateAndRestart() ASF will automatically check for new versions every 1 día.
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|UpdateASF() Checking for new version...
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|UpdateASF() Local version: 6.2.0.5 | Remote version: 6.2.0.5
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|Load() Loading STD global cache...
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|Load() Validating STD global cache integrity...
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|OnASFInit() SteamTokenDumperPlugin is currently disabled according to your configuration. If you'd like to help SteamDB in data submission, please check out our wiki.
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|StartInteractiveConsole() Interactive console is now active, type 'c' in order to enter command mode.
+2025-08-29 10:10:01|ArchiSteamFarm-5256|INFO|ASF|Start() Starting IPC server...
+2025-08-29 10:10:02|ArchiSteamFarm-5256|INFO|Microsoft.Hosting.Lifetime|Now listening on: http://localhost:1242
+2025-08-29 10:10:02|ArchiSteamFarm-5256|INFO|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2025-08-29 10:10:02|ArchiSteamFarm-5256|INFO|Microsoft.Hosting.Lifetime|Hosting environment: Production
+2025-08-29 10:10:02|ArchiSteamFarm-5256|INFO|Microsoft.Hosting.Lifetime|Content root path: C:\Users\Poguito\Downloads\Bot Steam
+2025-08-29 10:10:02|ArchiSteamFarm-5256|INFO|ASF|Start() IPC server ready!
+2025-08-29 10:10:02|ArchiSteamFarm-5256|INFO|Pepe|OnBotInitModules() Enable Free Packages : True
+2025-08-29 10:10:02|ArchiSteamFarm-5256|INFO|Pepe|OnBotInitModules() Free Packages Limit : 25
+2025-08-29 10:10:02|ArchiSteamFarm-5256|INFO|Pepe|Start() Starting...
+2025-08-29 10:10:02|ArchiSteamFarm-5256|INFO|Pepe|Connect() Connecting...
+2025-08-29 10:10:02|ArchiSteamFarm-5256|INFO|Pepe|OnConnected() Connected to Steam!
+2025-08-29 10:10:02|ArchiSteamFarm-5256|INFO|Pepe|OnConnected() Logging in...
+2025-08-29 10:10:03|ArchiSteamFarm-5256|INFO|Pepe|OnLoggedOn() Successfully logged on as 76561199061654309/poguitoisgod.
+2025-08-29 10:10:03|ArchiSteamFarm-5256|INFO|Pepe|Init() Success!
+2025-08-29 10:10:04|ArchiSteamFarm-5256|DEBUG|ASF|OnPICSRestart() PICS restarted, skipping from change number 30600602 to 30850876
+2025-08-29 10:10:04|ArchiSteamFarm-5256|DEBUG|ASF|OnPICSRestart() Possibly missed some free apps due to PICS restart
+2025-08-29 10:10:05|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:10:07|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:11:04|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/1462760 | Status: OK | Items: app/1462760, sub/990329
+2025-08-29 10:11:04|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:11:06|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:11:09|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/2618260 | Status: OK | Items: app/2618260, sub/939312
+2025-08-29 10:11:09|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:11:11|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:11:14|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/3566850 | Status: OK | Items: app/3566850, sub/1258582
+2025-08-29 10:11:15|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:11:17|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:11:20|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/2473330 | Status: OK | Items: app/2473330, sub/890171
+2025-08-29 10:11:20|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:11:22|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:11:25|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/867390 | Status: OK | Items: app/867390, sub/339151
+2025-08-29 10:11:25|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:11:27|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:11:30|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/1366920 | Status: OK | Items: app/1366920, sub/479395
+2025-08-29 10:11:31|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:11:33|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:11:36|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/3150720 | Status: OK | Items: app/3150720, sub/1118386
+2025-08-29 10:11:36|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:11:38|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:11:41|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/1554240 | Status: OK | Items: app/1554240, sub/548893
+2025-08-29 10:11:41|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:11:43|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:11:46|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/459160 | Status: OK | Items: app/459160, sub/99873
+2025-08-29 10:11:46|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:11:48|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:11:52|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/1398210 | Status: OK | Items: app/1398210, sub/490573
+2025-08-29 10:11:52|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:11:54|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:11:57|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/3338200 | Status: OK | Items: app/3338200, sub/1181685
+2025-08-29 10:11:57|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:11:59|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:12:02|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/2016160 | Status: OK | Items: app/2016160, sub/727915
+2025-08-29 10:12:02|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:12:04|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:12:08|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/716750 | Status: OK | Items: app/716750, sub/960535
+2025-08-29 10:12:08|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:12:10|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:12:13|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/1383480 | Status: OK | Items: app/1383480, sub/485468
+2025-08-29 10:12:13|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:12:15|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:12:18|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/3070500 | Status: OK | Items: app/3070500, sub/1091098
+2025-08-29 10:12:18|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:12:20|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:12:23|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/3851650 | Status: OK | Items: app/3851650, sub/1354251
+2025-08-29 10:12:24|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:12:26|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:12:29|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/2730800 | Status: OK | Items: app/2730800, sub/977243
+2025-08-29 10:12:29|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:12:31|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:12:34|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/3234730 | Status: OK | Items: app/3234730, sub/1146642
+2025-08-29 10:12:39|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/2696520 | Status: OK | Items: app/2696520, sub/1287756
+2025-08-29 10:12:44|ArchiSteamFarm-5256|DEBUG|Pepe|ClaimFreeApp() ID: app/3725090 | Status: AlreadyOwned
+2025-08-29 10:12:47|ArchiSteamFarm-5256|INFO|Pepe|Stop() Stopping...
+2025-08-29 10:12:47|ArchiSteamFarm-5256|INFO|Pepe|OnDisconnected() Disconnected from Steam!
+2025-08-29 10:12:47|ArchiSteamFarm-5256|INFO|Pepe|OnBotInitModules() Enable Free Packages : True
+2025-08-29 10:12:47|ArchiSteamFarm-5256|INFO|Pepe|OnBotInitModules() Free Packages Limit : 25
+2025-08-29 10:12:47|ArchiSteamFarm-5256|INFO|Pepe|Start() Starting...
+2025-08-29 10:12:47|ArchiSteamFarm-5256|INFO|Pepe|Connect() Connecting...
+2025-08-29 10:12:47|ArchiSteamFarm-5256|INFO|Pepe|OnConnected() Connected to Steam!
+2025-08-29 10:12:47|ArchiSteamFarm-5256|INFO|Pepe|OnConnected() Logging in...
+2025-08-29 10:12:47|ArchiSteamFarm-5256|INFO|Pepe|OnLoggedOn() Successfully logged on as 76561199061654309/poguitoisgod.
+2025-08-29 10:12:47|ArchiSteamFarm-5256|INFO|Pepe|Init() Success!
+2025-08-29 10:12:47|ArchiSteamFarm-5256|INFO|Pepe|IsAnythingToFarm() Checking first badge page...
+2025-08-29 10:12:49|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:12:51|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:12:58|ArchiSteamFarm-5256|DEBUG|ASF|OnPICSRestart() Recovered 3981 app changes at change number 30841835
+2025-08-29 10:12:58|ArchiSteamFarm-5256|DEBUG|ASF|OnPICSRestart() Possibly missed some free packages due to PICS restart
+2025-08-29 10:13:48|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/2433470 | Status: OK | Items: app/2433470, sub/875758
+2025-08-29 10:13:48|ArchiSteamFarm-5256|INFO|Pepe|IsAnythingToFarm() Checking first badge page...
+2025-08-29 10:13:49|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:13:51|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:13:54|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/3258800 | Status: OK | Items: app/3258800, sub/1154881
+2025-08-29 10:13:54|ArchiSteamFarm-5256|INFO|Pepe|IsAnythingToFarm() Checking first badge page...
+2025-08-29 10:13:55|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:13:57|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:13:59|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/636930 | Status: OK | Items: app/636930, sub/176530
+2025-08-29 10:13:59|ArchiSteamFarm-5256|INFO|Pepe|IsAnythingToFarm() Checking first badge page...
+2025-08-29 10:14:00|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:14:02|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:14:04|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/2558580 | Status: OK | Items: app/2558580, sub/919020
+2025-08-29 10:14:04|ArchiSteamFarm-5256|INFO|Pepe|IsAnythingToFarm() Checking first badge page...
+2025-08-29 10:14:05|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:14:07|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:14:10|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/2631210 | Status: OK | Items: app/2631210, sub/943642
+2025-08-29 10:14:10|ArchiSteamFarm-5256|INFO|Pepe|IsAnythingToFarm() Checking first badge page...
+2025-08-29 10:14:11|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:14:13|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:14:15|ArchiSteamFarm-5256|INFO|Pepe|ClaimFreeApp() ID: app/3052450 | Status: OK | Items: app/3052450, sub/1084908
+2025-08-29 10:14:15|ArchiSteamFarm-5256|INFO|Pepe|IsAnythingToFarm() Checking first badge page...
+2025-08-29 10:14:16|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:14:18|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:14:19|ArchiSteamFarm-5256|INFO|Pepe|Stop() Stopping...
+2025-08-29 10:14:19|ArchiSteamFarm-5256|INFO|Pepe|OnDisconnected() Disconnected from Steam!
+2025-08-29 10:14:19|ArchiSteamFarm-5256|INFO|Pepe|OnBotInitModules() Enable Free Packages : True
+2025-08-29 10:14:19|ArchiSteamFarm-5256|INFO|Pepe|OnBotInitModules() Free Packages Limit : 25
+2025-08-29 10:14:19|ArchiSteamFarm-5256|INFO|Pepe|Start() Starting...
+2025-08-29 10:14:19|ArchiSteamFarm-5256|INFO|Pepe|Connect() Connecting...
+2025-08-29 10:14:19|ArchiSteamFarm-5256|INFO|Pepe|OnConnected() Connected to Steam!
+2025-08-29 10:14:19|ArchiSteamFarm-5256|INFO|Pepe|OnConnected() Logging in...
+2025-08-29 10:14:19|ArchiSteamFarm-5256|ERROR|ASF|GetFilterables() parentProductInfos is null!
+2025-08-29 10:14:19|ArchiSteamFarm-5256|ERROR|ASF|HandleProductInfo() Failed to fetch product info
+2025-08-29 10:14:19|ArchiSteamFarm-5256|INFO|Pepe|OnLoggedOn() Successfully logged on as 76561199061654309/poguitoisgod.
+2025-08-29 10:14:19|ArchiSteamFarm-5256|INFO|Pepe|Init() Success!
+2025-08-29 10:14:19|ArchiSteamFarm-5256|INFO|Pepe|IsAnythingToFarm() Checking first badge page...
+2025-08-29 10:14:20|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:14:22|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:15:20|ArchiSteamFarm-5256|INFO|Pepe|BeforeProcessing() Pausing free package activations until 11:45:15 a. m.
+2025-08-29 10:16:03|ArchiSteamFarm-5256|DEBUG|ASF|OnPICSRestart() Recovered 4000 package changes at change number 30820000
+2025-08-29 10:19:49|ArchiSteamFarm-5256|INFO|Pepe|Stop() Stopping...
+2025-08-29 10:19:49|ArchiSteamFarm-5256|INFO|Pepe|OnDisconnected() Disconnected from Steam!
+2025-08-29 10:19:49|ArchiSteamFarm-5256|INFO|Pepe|OnBotInitModules() Enable Free Packages : True
+2025-08-29 10:19:49|ArchiSteamFarm-5256|INFO|Pepe|OnBotInitModules() Free Packages Limit : 25
+2025-08-29 10:19:49|ArchiSteamFarm-5256|INFO|Pepe|Start() Starting...
+2025-08-29 10:19:49|ArchiSteamFarm-5256|INFO|Pepe|Connect() Connecting...
+2025-08-29 10:19:49|ArchiSteamFarm-5256|INFO|Pepe|OnConnected() Connected to Steam!
+2025-08-29 10:19:49|ArchiSteamFarm-5256|INFO|Pepe|OnConnected() Logging in...
+2025-08-29 10:19:49|ArchiSteamFarm-5256|INFO|Pepe|OnLoggedOn() Successfully logged on as 76561199061654309/poguitoisgod.
+2025-08-29 10:19:49|ArchiSteamFarm-5256|INFO|Pepe|Init() Success!
+2025-08-29 10:19:49|ArchiSteamFarm-5256|INFO|Pepe|StartFarming() We don't have anything to farm on this account!
+2025-08-29 10:19:51|ArchiSteamFarm-5256|INFO|Pepe|ResetGamesPlayed() Playing selected GamesPlayedWhileIdle: 753, 1174180, 1313140, 1623730, 1172620, 739630, 1938090, 227300, 291550, 976730, 2379780, 3164500, 2073850, 976310, 1677740, 1260320, 322170, 1293830, 107410, 413150, 550, 274190, 641990, 239030, 204360, 105600, 500, 271590, 1326470, 242760, 1091500, 731490
+2025-08-29 10:20:07|ArchiSteamFarm-5256|INFO|Microsoft.Hosting.Lifetime|Application is shutting down...
+2025-08-29 10:20:07|ArchiSteamFarm-5256|INFO|Pepe|Stop() Stopping...
+2025-08-29 10:20:07|ArchiSteamFarm-5256|INFO|Pepe|OnDisconnected() Disconnected from Steam!
